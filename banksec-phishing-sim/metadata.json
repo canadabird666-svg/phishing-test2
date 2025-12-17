@@ -1,0 +1,5 @@
+{
+  "name": "BankSec Phishing Sim",
+  "description": "A social engineering simulation platform for security training scenarios, featuring campaign management and educational trap pages.",
+  "requestFramePermissions": []
+}
